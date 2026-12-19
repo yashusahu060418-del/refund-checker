@@ -1,0 +1,7 @@
+﻿# Ignore cafe/PDF documents and local outputs
+*.pdf
+attendance_output.csv
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
